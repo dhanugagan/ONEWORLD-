@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "ONEWORLD Cyber Defense & Community Resilience Network",
+  "short_name": "ONEWORLD",
+  "description": "Unified cyber defense and community intelligence network for fraud defense, SME audit, and threat correlation.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#06b6d4",
+  "background_color": "#020617",
+  "categories": ["security", "utilities", "productivity"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

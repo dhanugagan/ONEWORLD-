@@ -1,0 +1,6 @@
+{
+  "name": "ONEWORLD — Real-World Cyber & Community Defense Network",
+  "description": "Unified cyber defense and community intelligence network combining ScamShield AI, CyberCare, IdentityGuard, CommunitySignal, and CollectiveDefense into a shared threat-resilience ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
